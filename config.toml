@@ -1,0 +1,8 @@
+baseURL = '/'
+languageCode = 'en-us'
+title = 'psix2dev'
+theme = 'ritzy'
+
+[params]
+  author = "Psix2"
+  description = "Graphics programming & tech deep dives"
