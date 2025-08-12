@@ -6,3 +6,7 @@ theme = 'ritzy'
 [params]
   author = "Psix2"
   description = "Graphics programming & tech deep dives"
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
